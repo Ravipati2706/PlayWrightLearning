@@ -1,0 +1,50 @@
+Playwight Installation Steps:
+-------------------------------
+*Prerequisites
+*Java 11 or above (Java 21 supported)
+*Maven installed & configured
+*IDE: Eclipse / IntelliJ
+*Internet connection (browser download required)
+ -----------------------------------------------------
+2.Create Maven Project
+Use simple project (no archetype)
+Example:
+GroupId    : com.playwright
+ArtifactId : playwright-learning
+-----------------------------------------------------
+3.Add Playwright Dependency (pom.xml)
+<dependency>
+    <groupId>com.microsoft.playwright</groupId>
+    <artifactId>playwright</artifactId>
+    <version>1.41.2</version>
+</dependency>
+-------------------------------------------------------
+4. Update Maven Project
+Right-click project → Maven → Update Project
+Downloads Playwright libraries
+----------------------------------------------------
+5. Install Playwright Browsers (Mandatory)
+Run once: cmd
+mvn exec:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install"
+--------------------------------------------------------------------------------------------
+
+##############################################################################################################
+Playwright Inspector:
+Purpose: Debugging,Locator inspection,Step-by-step execution
+
+How it opens:
+page.pause()
+PWDEBUG=1
+
+What it shows:
+Executed steps log
+Locator picker
+Resume / Step buttons
+
+In Cmd we have paste this code
+mvn exec:java -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="codegen https://example.com"
+ before thet we have to install maven and set environment variables oterwise it wont work.
+ 
+Method 2: Using page.pause() (Recommended)
+page.pause();
+ 

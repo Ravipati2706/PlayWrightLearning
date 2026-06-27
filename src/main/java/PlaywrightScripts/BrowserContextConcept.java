@@ -29,7 +29,7 @@ public class BrowserContextConcept {
 	        BrowserContext context2 = browser.newContext();
 	        Page page2 = context2.newPage();
 
-	        page2.navigate("http://automationpractice.com/");
+	        page2.navigate("https://testautomationpractice.blogspot.com/");
 	        page2.fill("#search_query_top", "Dress");
 	        System.out.println("Page2 Title: " + page2.title());
 
